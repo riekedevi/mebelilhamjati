@@ -1,7 +1,7 @@
 /* Service Worker — Mebel Ilham Jati Solo
    Offline-first for the static app shell. */
 
-const CACHE = "ijs-shell-v3";
+const CACHE = "ijs-shell-v4";
 
 /* Core static files that never get hashed (served from public/). */
 const STATIC_ASSETS = [

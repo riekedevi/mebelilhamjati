@@ -75,12 +75,14 @@ export const visitSteps = [
 
 /* Galeri hasil pekerjaan */
 export const gallery = [
-  { img: "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Meja makan kayu jati" },
-  { img: "https://images.pexels.com/photos/6585757/pexels-photo-6585757.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Lemari pakaian jati" },
-  { img: "https://images.pexels.com/photos/7109998/pexels-photo-7109998.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Proses pengerjaan furniture" },
-  { img: "https://images.pexels.com/photos/6585598/pexels-photo-6585598.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Tempat tidur jati minimalis" },
-  { img: "https://images.pexels.com/photos/5466146/pexels-photo-5466146.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Proses finishing furniture" },
-  { img: "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Rak buku dan TV kayu" },
-  { img: "https://images.pexels.com/photos/7061419/pexels-photo-7061419.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Wardrobe jati custom" },
-  { img: "https://images.pexels.com/photos/27520661/pexels-photo-27520661.jpeg?auto=compress&cs=tinysrgb&w=600", alt: "Perbaikan furniture di workshop" }
+  { img: "/assets/photo_2026-12-07_23-54-26_(8).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 1" },
+  { img: "/assets/photo_2026-12-07_23-54-25_(4).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 2" },
+  { img: "/assets/photo_2026-12-07_23-54-25_(3).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 3" },
+  { img: "/assets/photo_2026-12-07_23-54-26_(2).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 4" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(8).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 5" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(5).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 6" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(2).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 7" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(7).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 8" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(10).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 9" },
+  { img: "/assets/photo_2026-12-07_23-54-28_(5).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 10" },
 ];
