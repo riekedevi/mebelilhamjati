@@ -85,4 +85,8 @@ export const gallery = [
   { img: "/assets/photo_2026-12-07_23-54-27_(7).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 8" },
   { img: "/assets/photo_2026-12-07_23-54-27_(10).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 9" },
   { img: "/assets/photo_2026-12-07_23-54-28_(5).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 10" },
+  { img: "/assets/photo_2026-12-07_23-54-28.jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 11" },
+  { img: "/assets/photo_2026-12-07_23-54-27_(11).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 12" },
+  { img: "/assets/photo_2026-12-07_23-54-28_(2).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 13" },
+  { img: "/assets/photo_2026-12-07_23-54-28_(3).jpg", alt: "Hasil pengerjaan Mebel Ilham Jati 14" },
 ];
